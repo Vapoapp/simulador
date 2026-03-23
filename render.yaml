@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: simulador-operacional
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: WINDY_API_KEY
+        value: rQKxyqtaerg4AmTLG3MaMpFd9uTYLYWO
